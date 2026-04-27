@@ -28,3 +28,24 @@ vendor/
 coverage/
 .cache/
 tmp/
+
+# ── DL Tutorial project ──
+# Data contents (keep directory)
+data/*
+!data/.gitkeep
+
+# Outputs and checkpoints (generated at runtime)
+outputs/*
+!outputs/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Python packaging
+*.egg-info/
+
+# Experiment tracking
+wandb/
